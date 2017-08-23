@@ -1,5 +1,3 @@
-# Technical Details
-
 ## File Naming Conventions
 
 The Javascript files are named according to the function they perform. Every task has a seperate file.
