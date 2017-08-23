@@ -80,3 +80,11 @@ Update the line `$translateProvider.preferredLanguage('en')` to update the value
 
 The app also has a directive in the `common` folder by the name of `translate-helper` Which can be added anywhere in the UI to give a dropdown to change language of the project. at any given time
 * Note: When you add a new language make sure to add it as an option to the select of this directive if using `translate-helper`.
+
+## Common Directives
+
+### ApiValidate
+The `api-validate` Directive can be used as UI elements where forms are present to show error messages from API. The api-validate directive works by adding the errors into the directive through a HTTP interceptor.
+
+### TranslateHelper
+The Translate helper directive can be used as means to change the web app language. The specifications of localization are discussed above.
